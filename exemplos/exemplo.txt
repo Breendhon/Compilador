@@ -1,0 +1,17 @@
+var a: Int = 20
+var b: String = "teste"
+var c: Bool = false
+
+// Estrutura If / Else If / Else
+if a == 20 {
+    print("Bloco ELSE IF")
+} else {
+    print("Bloco ELSE")
+}
+
+print("Iniciando o loop...")
+for i in 1...5 {
+    print(i)
+}
+print (a)
+print("Fim do programa")
